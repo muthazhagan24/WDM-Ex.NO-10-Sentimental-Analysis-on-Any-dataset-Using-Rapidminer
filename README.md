@@ -1,7 +1,6 @@
 # WDM-Ex.NO-10-Sentimental-Analysis-on-Any-dataset-Using-Rapidminer
 **DATE:**<br>
-**AIM:**<br>
-To create a project for Sentimental Analysis on Any Dataset a Using Rapidminer<br>
+**AIM:**<br>ataset a Using Rapidminer<br>
 **Description:**<br>
 **Procedure:**<br>
 **1.Import Excel data**<br>
